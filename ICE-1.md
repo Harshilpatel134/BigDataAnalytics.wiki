@@ -1,12 +1,14 @@
 Welcome to the BigDataAnalytics wiki!
 # ICE 1
+[Document](https://github.com/Harshilpatel134/BigDataAnalytics/tree/master/ICE1/Document)
 ***
 In this class,I have installed the necessary software to work with machine learning. Below you could find the screenshots of them.
 
-[Document](https://github.com/Harshilpatel134/BigDataAnalytics/tree/master/ICE1/Document)
 
-my class id:
-partner class id:
+
+my class id: 19
+<br>
+partner class id: 5
 
 ***
 1. Github account: I  have taken a screenshot of my github account. 
