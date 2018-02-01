@@ -18,3 +18,10 @@ name Santosh jada
 # Description
 to achieve our goal we will first load data file than we will remove distinct word and create rdd for that.
 than we will apply group-by function on that rdd to achieve our desired output.
+<br>
+<br>
+
+### .mapValues(_.map(_._2).mkString("(",",",")"))
+
+i am using this code to remove the word compact buffer from the output.
+
