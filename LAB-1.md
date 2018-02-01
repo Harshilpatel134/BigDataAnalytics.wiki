@@ -11,8 +11,8 @@ Name: santhosh <br>
 
 <br>
 ## Code:
-[Code](https://github.com/Harshilpatel134/BigDataAnalytics/blob/master/LAB%201/Scource/CS5542-Tutorial1B-SparkSourceCode/SparkWordCount.scala)
-<br>
+
+
 ![](https://github.com/Harshilpatel134/BigDataAnalytics/blob/master/LAB%201/Document/program%201.PNG)
 
 After loading data into val. Input we will create key value pair of user id and 1 like (123,1) (234,1) and so on.
