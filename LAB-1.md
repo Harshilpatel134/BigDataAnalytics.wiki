@@ -16,7 +16,7 @@ Name: santhosh <br>
 ![](https://github.com/Harshilpatel134/BigDataAnalytics/blob/master/LAB%201/Document/program%201.PNG)
 
 After loading data into val. Input we will create key value pair of user id and 1 like (123,1) (234,1) and so on.
-After this we will reduce key value pair so getting as the count of the user as review a item.
+After this we will reduce key value pair for getting the count of the review made by user.
 Than we will use filter to get only user that have reviewed more than 25 items.
 <br>
 ## Output:
