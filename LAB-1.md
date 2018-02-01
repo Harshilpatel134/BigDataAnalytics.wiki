@@ -11,7 +11,9 @@ Name: santhosh <br>
 
 <br>
 ## Code:
+[Code](https://github.com/Harshilpatel134/BigDataAnalytics/blob/master/LAB%201/Scource/CS5542-Tutorial1B-SparkSourceCode/SparkWordCount.scala)
 
+<br>
 
 ![](https://github.com/Harshilpatel134/BigDataAnalytics/blob/master/LAB%201/Document/program%201.PNG)
 
