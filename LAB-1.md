@@ -10,7 +10,8 @@ Partner id: 5 <br>
 Name: santhosh <br>
 
 <br>
-## Code:
+## Code
+<br>
 [Code](https://github.com/Harshilpatel134/BigDataAnalytics/blob/master/LAB%201/Scource/CS5542-Tutorial1B-SparkSourceCode/SparkWordCount.scala)
 
 <br>
