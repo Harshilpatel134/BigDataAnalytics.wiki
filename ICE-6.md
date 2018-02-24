@@ -5,7 +5,7 @@
 my class id: 19 
 name: Harshil Patel
 <br>
-partner's##  class id: 5 
+partner class id: 5 
 name: Santosh jada
 
 
